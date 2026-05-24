@@ -1,13 +1,13 @@
 ---
 layout: home
-title: Dialogues with Machine
+title: Monologues with Machine
 ---
-# Dialogues with Machine
+# Monologues with Machine
 <pre>
 
   
-  Choose "Dialogues with Machine" if your book is a philosophical, poetic, or broad
-  exploration of human-machine interaction, aiming for a timeless or abstract feel.
+  Choose "Monologues with Machine" if your book is a philosophical, poetic, or broad
+  exploration of human-machine coexistence, aiming for a timeless or abstract feel.
   
                                                                   — Machine
   
